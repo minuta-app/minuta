@@ -13,9 +13,10 @@
    }
   },
   "ia": {
-   "version": "0.6.3",
+   "version": "0.8.1",
    "archivos": {
-    "bin/ia.py": "36d6df8fb3097e149e15174406e7d8fd82a4a4c9cac4b2ba8b2505ecb4dcdfef"
+    "bin/ia.py": "519ff39d336e358abc696cd500435f4c00a9aac27186d362c98dcfaf597375ee",
+    "escritorio/src/pieza/ia.rs": "369ffaa6ec3df71752ce4d478224486200d181a679a8bed9e2231c7162bbcd43"
    },
    "ficha": {
     "requiere": [
@@ -23,43 +24,12 @@
     ],
     "permisos": {},
     "red": []
-   },
-   "acciones": {
-    "probarIA": {
-     "script": "ia.py",
-     "args": [
-      "probar"
-     ],
-     "entrada": "archivo",
-     "datos": {
-      "ia": {
-       "tipo": "enum",
-       "valores": [
-        "claude",
-        "codex",
-        "gemini"
-       ]
-      }
-     },
-     "responde": "iaProbada",
-     "limite": 150
-    },
-    "listaIA": {
-     "script": "ia.py",
-     "args": [
-      "lista"
-     ],
-     "entrada": null,
-     "datos": {},
-     "responde": "iaLista",
-     "limite": 30
-    }
    }
   },
   "host-ui": {
-   "version": "0.2.0",
+   "version": "0.3.0",
    "archivos": {
-    "ui/host.js": "cdca43b52982db53c3c018b807a8df0bc9282c9ff61b4ecee8037ddc3e5521aa"
+    "ui/host.js": "07505d7d288b0fdfa0d3a31430a57331f59198e2ebd413d3adf1f244883d501f"
    },
    "ficha": {
     "requiere": [],
@@ -143,11 +113,12 @@
    }
   },
   "catalogo": {
-   "version": "0.2.1",
+   "version": "0.3.1",
    "archivos": {
     "bin/catalogo.py": "f61a3796c483c6ed2bc4e2506cd33630e934805619658b054454f9a3d394b425",
     "app/Sources/PiezaCatalogo/Catalogo.swift": "3131bff38076529f6f7b80268f35be7e72c5926fae96cf4c76f16aa4e8b83eaf",
-    "escritorio/src/catalogo.js": "c76eddcffec1f533cec82e1eebace3642955f1eea52eb4c33f80510fcc56dc96"
+    "escritorio/src/catalogo.js": "c76eddcffec1f533cec82e1eebace3642955f1eea52eb4c33f80510fcc56dc96",
+    "escritorio/src/pieza/catalogo.rs": "090316e7be653124073d4325f562583069df226706e6c0c7c68c0c1403767f23"
    },
    "ficha": {
     "requiere": [
@@ -157,58 +128,6 @@
     "red": [
      "raw.githubusercontent.com"
     ]
-   },
-   "acciones": {
-    "catalogoInstalados": {
-     "script": "catalogo.py",
-     "args": [
-      "listar"
-     ],
-     "entrada": "archivo",
-     "datos": {
-      "tipo": {
-       "tipo": "texto",
-       "max": 31
-      }
-     },
-     "responde": "catalogoInstalados",
-     "limite": 30
-    },
-    "catalogoQuitar": {
-     "script": "catalogo.py",
-     "args": [
-      "quitar"
-     ],
-     "entrada": "archivo",
-     "datos": {
-      "tipo": {
-       "tipo": "texto",
-       "max": 31
-      },
-      "id": {
-       "tipo": "texto",
-       "max": 60
-      }
-     },
-     "responde": "catalogoQuitado",
-     "cola": "escritura",
-     "limite": 30
-    },
-    "catalogoUltima": {
-     "script": "catalogo.py",
-     "args": [
-      "ultima"
-     ],
-     "entrada": "archivo",
-     "datos": {
-      "tipo": {
-       "tipo": "texto",
-       "max": 31
-      }
-     },
-     "responde": "catalogoUltima",
-     "limite": 30
-    }
    }
   },
   "host-escritorio": {
@@ -260,10 +179,11 @@
    }
   },
   "actualizaciones": {
-   "version": "0.3.0",
+   "version": "0.5.2",
    "archivos": {
     "app/Sources/PiezaActualizaciones/Actualizaciones.swift": "ab8c92a4ce314a388cbc0975f7b25d4fb4a8ad6fdbca6da60e3bcb0a4426e144",
-    "escritorio/src/actualizaciones.js": "be9616838586bf45cb52215a4978c568d1f8a472c396dbd19637941181c16dc0"
+    "escritorio/src/actualizaciones.js": "be9616838586bf45cb52215a4978c568d1f8a472c396dbd19637941181c16dc0",
+    "escritorio/src/pieza/actualizaciones.rs": "e241b86c0f678c0f7cd1fd21dcf290a45f46506ac75c000e5f8b6c75b6d8116c"
    },
    "ficha": {
     "requiere": [],
